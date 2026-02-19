@@ -1,0 +1,33 @@
+# Docker
+docker-compose.yml
+docker-compose.override.yml
+
+# WordPress
+wp-config.php
+wp-content/
+
+# Base de données
+*.sql
+*.sql.gz
+
+# Logs
+logs/
+*.log
+
+# Cache
+wp-content/cache/
+wp-content/uploads/cache/
+
+# Temp
+tmp/
+.temp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+._*

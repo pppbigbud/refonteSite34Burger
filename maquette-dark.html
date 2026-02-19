@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>34Burger - Maquette Dark Moderne</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="maquette-dark.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60'%3E%3Ctext x='50%25' y='50%25' font-size='24' font-weight='bold' text-anchor='middle' dy='.3em' fill='%23FF6B35'%3E34%3C/text%3E%3Ctext x='50%25' y='50%25' font-size='18' font-weight='bold' text-anchor='middle' dy='.3em' fill='white' x='70%25'%3EBurger%3C/text%3E%3C/svg%3E" alt="34Burger">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Accueil</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">À propos</a></li>
+                <li><a href="#commande" class="nav-link">Commande</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="line-1">Des Burgers</span>
+                    <span class="line-2">d'Exception</span>
+                </h1>
+                <p class="hero-subtitle">Ingrédients frais, saveurs authentiques, expérience mémorable</p>
+                <div class="hero-cta">
+                    <button class="btn-primary">Voir le Menu</button>
+                    <button class="btn-secondary">Commander à Emporter</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="burger-card">
+                    <img src="https://via.placeholder.com/400x300/FF6B35/FFFFFF?text=Signature+Burger" alt="Signature Burger">
+                    <div class="burger-info">
+                        <h3>Signature Burger</h3>
+                        <p>Notre création exclusive</p>
+                        <span class="price">12.90€</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Notre Menu</h2>
+                <p>Découvrez nos créations artisanales</p>
+            </div>
+            
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="burgers">Burgers</button>
+                <button class="category-btn" data-category="tacos">Tacos</button>
+                <button class="category-btn" data-category="accompagnements">Accompagnements</button>
+                <button class="category-btn" data-category="boissons">Boissons</button>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-item" data-category="burgers">
+                    <div class="menu-item-image">
+                        <img src="https://via.placeholder.com/300x200/FF6B35/FFFFFF?text=Classic+Burger" alt="Classic Burger">
+                        <div class="menu-item-badge">Best-seller</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Classic Burger</h3>
+                        <p>Steak maison, salade, tomate, cheddar, sauce secrète</p>
+                        <div class="menu-item-footer">
+                            <span class="price">9.90€</span>
+                            <button class="add-to-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="burgers">
+                    <div class="menu-item-image">
+                        <img src="https://via.placeholder.com/300x200/FF6B35/FFFFFF?text=Cheese+Burger" alt="Cheese Burger">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Cheese Burger</h3>
+                        <p>Double cheddar, bacon caramelisé, oignons rouges</p>
+                        <div class="menu-item-footer">
+                            <span class="price">11.90€</span>
+                            <button class="add-to-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="tacos">
+                    <div class="menu-item-image">
+                        <img src="https://via.placeholder.com/300x200/FF6B35/FFFFFF?text=Tacos+Maison" alt="Tacos Maison">
+                        <div class="menu-item-badge">Nouveau</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Tacos Maison</h3>
+                        <p>Viande marinée, fromage fondant, légumes grillés</p>
+                        <div class="menu-item-footer">
+                            <span class="price">8.90€</span>
+                            <button class="add-to-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="accompagnements">
+                    <div class="menu-item-image">
+                        <img src="https://via.placeholder.com/300x200/FF6B35/FFFFFF?text=Frites+Maison" alt="Frites Maison">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Frites Maison</h3>
+                        <p>Frites croustillantes avec sel et herbes</p>
+                        <div class="menu-item-footer">
+                            <span class="price">3.90€</span>
+                            <button class="add-to-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Notre Histoire</h2>
+                    <p>Né d'une passion pour les burgers authentiques, 34Burger vous propose une expérience culinaire unique où chaque ingrédient est sélectionné avec soin.</p>
+                    <div class="values">
+                        <div class="value-item">
+                            <div class="value-icon">🥩</div>
+                            <h3>Qualité</h3>
+                            <p>Viandes françaises et produits locaux</p>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">👨‍🍳</div>
+                            <h3>Artisanal</h3>
+                            <p>Préparations maison quotidiennement</p>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">🌟</div>
+                            <h3>Originalité</h3>
+                            <p>Recettes exclusives et créatives</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://via.placeholder.com/500x400/2B2A2B/FFFFFF?text=Notre+Cuisine" alt="Notre Cuisine">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commande Section -->
+    <section id="commande" class="commande-section">
+        <div class="container">
+            <div class="commande-content">
+                <div class="commande-info">
+                    <h2>Commande à Emporter</h2>
+                    <div class="commande-item">
+                        <div class="commande-icon">�</div>
+                        <div class="commande-text">
+                            <h3>Horaires de commande</h3>
+                            <p>Lun-Dim: 11h30 - 23h00</p>
+                        </div>
+                    </div>
+                    <div class="commande-item">
+                        <div class="commande-icon">�</div>
+                        <div class="commande-text">
+                            <h3>Téléphone</h3>
+                            <p>04 67 34 34 34</p>
+                        </div>
+                    </div>
+                    <div class="commande-item">
+                        <div class="commande-icon">�</div>
+                        <div class="commande-text">
+                            <h3>Retrait</h3>
+                            <p>123 Avenue du Burger<br>34000 Montpellier</p>
+                        </div>
+                    </div>
+                    <div class="commande-delivery">
+                        <h3>Livraison disponible</h3>
+                        <p>Pour toute commande supérieure à 20€</p>
+                        <div class="delivery-partners">
+                            <span>Uber Eats</span>
+                            <span>Deliveroo</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="commande-form">
+                    <h3>Commande Rapide</h3>
+                    <form>
+                        <input type="text" placeholder="Nom" required>
+                        <input type="tel" placeholder="Téléphone" required>
+                        <input type="email" placeholder="Email">
+                        <textarea placeholder="Votre commande..." rows="4" required></textarea>
+                        <input type="time" required>
+                        <button type="submit" class="btn-primary">Envoyer la Commande</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60'%3E%3Ctext x='50%25' y='50%25' font-size='24' font-weight='bold' text-anchor='middle' dy='.3em' fill='%23FF6B35'%3E34%3C/text%3E%3Ctext x='50%25' y='50%25' font-size='18' font-weight='bold' text-anchor='middle' dy='.3em' fill='white' x='70%25'%3EBurger%3C/text%3E%3C/svg%3E" alt="34Burger">
+                    <p>Des burgers d'exception depuis 2020</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Menu</h4>
+                        <ul>
+                            <li><a href="#menu">Burgers</a></li>
+                            <li><a href="#menu">Tacos</a></li>
+                            <li><a href="#menu">Accompagnements</a></li>
+                            <li><a href="#menu">Boissons</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Info</h4>
+                        <ul>
+                            <li><a href="#about">À propos</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#">Mentions légales</a></li>
+                            <li><a href="#">CGV</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Suivez-nous</h4>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook">f</a>
+                            <a href="#" aria-label="Instagram">i</a>
+                            <a href="#" aria-label="Twitter">t</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 34Burger. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="maquette-dark.js"></script>
+</body>
+</html>

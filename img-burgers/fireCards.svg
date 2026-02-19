@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 2107 2137" style="enable-background:new 0 0 2107 2137;" xml:space="preserve">
+<style type="text/css">
+	.st0{filter:url(#Adobe_OpacityMaskFilter);}
+	.st1{fill:url(#SVGID_00000057125615012577174340000013736141651360119998_);}
+	.st2{mask:url(#SVGID_1_);}
+	.st3{filter:url(#Adobe_OpacityMaskFilter_00000016076532766191284420000001372307939537962381_);}
+	.st4{fill:url(#SVGID_00000176014476026657844500000006840953574776000687_);}
+	.st5{mask:url(#SVGID_00000182517056291482841020000004804229300790606266_);}
+</style>
+<g>
+	<defs>
+		<filter id="Adobe_OpacityMaskFilter" filterUnits="userSpaceOnUse" x="0" y="532.6" width="696.5" height="1523.8">
+			<feColorMatrix  type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/>
+		</filter>
+	</defs>
+	<mask maskUnits="userSpaceOnUse" x="0" y="532.6" width="696.5" height="1523.8" id="SVGID_1_">
+		<g class="st0">
+			
+				<linearGradient id="SVGID_00000181062470157975801290000010578594543438043797_" gradientUnits="userSpaceOnUse" x1="1.588" y1="1348.8021" x2="694.6798" y2="1348.8021">
+				<stop  offset="0" style="stop-color:#FFFFFF"/>
+				<stop  offset="1" style="stop-color:#000000"/>
+			</linearGradient>
+			
+				<rect x="1.6" y="568.4" style="fill:url(#SVGID_00000181062470157975801290000010578594543438043797_);" width="693.1" height="1560.9"/>
+		</g>
+	</mask>
+	<g class="st2">
+		<g>
+			
+				<image style="overflow:visible;" width="2902" height="6349" xlink:href="E9F1C11F.png"  transform="matrix(0.24 0 0 0.24 0 532.6)">
+			</image>
+		</g>
+	</g>
+	<g>
+		
+			<image style="overflow:visible;" width="2338" height="5358" xlink:href="E9F1C114.png"  transform="matrix(0.24 0 0 0.24 67.68 851.08)">
+		</image>
+	</g>
+</g>
+<g>
+	<defs>
+		
+			<filter id="Adobe_OpacityMaskFilter_00000096018931595857972390000005473535702865969282_" filterUnits="userSpaceOnUse" x="1532.9" y="843.2" width="561.1" height="1227.6">
+			<feColorMatrix  type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/>
+		</filter>
+	</defs>
+	
+		<mask maskUnits="userSpaceOnUse" x="1532.9" y="843.2" width="561.1" height="1227.6" id="SVGID_00000010284438757613406260000003294815741717339317_">
+		<g style="filter:url(#Adobe_OpacityMaskFilter_00000096018931595857972390000005473535702865969282_);">
+			
+				<linearGradient id="SVGID_00000170999907803503004400000003960027952476905869_" gradientUnits="userSpaceOnUse" x1="888.4868" y1="1500.7885" x2="1446.8202" y2="1500.7885" gradientTransform="matrix(-1 0 0 1 2981.0959 0)">
+				<stop  offset="0" style="stop-color:#FFFFFF"/>
+				<stop  offset="1" style="stop-color:#000000"/>
+			</linearGradient>
+			
+				<rect x="1534.3" y="872.1" style="fill:url(#SVGID_00000170999907803503004400000003960027952476905869_);" width="558.3" height="1257.4"/>
+		</g>
+	</mask>
+	<g style="mask:url(#SVGID_00000010284438757613406260000003294815741717339317_);">
+		<g>
+			
+				<image style="overflow:visible;" width="2338" height="5115" xlink:href="E9F1C115.png"  transform="matrix(0.24 0 0 0.24 1532.88 843.16)">
+			</image>
+		</g>
+	</g>
+	<g>
+		
+			<image style="overflow:visible;" width="1884" height="4316" xlink:href="E9F1C116.png"  transform="matrix(0.24 0 0 0.24 1587.36 1099.96)">
+		</image>
+	</g>
+</g>
+<g>
+	
+		<image style="overflow:visible;" width="5461" height="5125" xlink:href="E9F1C117.png"  transform="matrix(0.24 0 0 0.24 431.52 903.64)">
+	</image>
+	
+		<image style="overflow:visible;" width="5085" height="4191" xlink:href="E9F1C127.png"  transform="matrix(0.24 0 0 0.24 427.92 1131.16)">
+	</image>
+	
+		<image style="overflow:visible;" width="5881" height="4266" xlink:href="E9F1C12B.png"  transform="matrix(0.24 0 0 0.24 381.12 1083.64)">
+	</image>
+</g>
+</svg>
